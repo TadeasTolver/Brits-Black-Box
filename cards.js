@@ -56,7 +56,7 @@ const documentaryCardsContent = [
     {
       name: "Action Oil (CZ)",
       text: `For: The Daily Deník Referendum, 2021<br><br>Miroslav Trávníček was a successful agricultural commodities trader until he found himself behind bars, accused of masterminding a VAT carousel fraud. But was he really the man behind it? An investigation uncovers other suspects and a trail that leads all the way to Andrej Babiš, the billionaire businessman who became Czech prime minister.<br><br>With Zuzana Vlasatá, Adam Voneš and Ondřej Merta`,
-      url: [null, "https://denikreferendum.cz/akceolej", null, null],
+      url: [null, null, null, 'https://www.youtube.com/watch?v=0P6fN_ZAlTA'],
       img: "Pictures/olej.jpg",
       big: 1.7
     },
@@ -213,7 +213,7 @@ const documentaryCardsContent = [
     {
       name: "Who Cares? (CZ)",
       text: "For: Charles University, 2024<br><br> Stories about and by people, who has lived institutional lives in Czechoslovakia/Czechia - and survived. 8 stories that want to challenge established ideas of otherness, vulnerability and care.",
-      url: [null, "https://kohobytozajimalo.transistor.fm/", null, null],
+      url: [null, null, null, 'https://www.youtube.com/watch?v=0hkNNyJl6VE'],
       img: "https://img.transistor.fm/-uGm_-fxYfywYJQfDi-p23z-Tdr5kkqli9tDICCogIs/rs:fit:600:288:1/q:60/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9sb2dv/cy9zaXRlLzE1MTQ1/LzBfVVZPRF9FUEla/T0RBLnBuZw.webp",
     },
 ];
