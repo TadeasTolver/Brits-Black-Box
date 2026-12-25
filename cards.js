@@ -10,7 +10,7 @@ const documentaryCardsContent = [
     {
       name: "Anatomy of Fear (CZ)",
       text: `For: Audionaut, 2020<br><br>“I fear that which I cannot see.” Anatomy of Fear is an in-depth exploration of one emotion captured in five true stories. A series of intimate micro-horrors in sound.<br><br>With Jiří Slavičínský and Martin Ožvold`,
-      url: [null, "https://audionaut.cz/podcasty/anatomie-strachu/", null, "https://www.youtube.com/watch?v=Tqyl-WXsm44"],
+      url: [null, null, null, "https://www.youtube.com/watch?v=Tqyl-WXsm44"],
       img: "Pictures/strach.png",
       big: 1.1
     },
@@ -63,7 +63,7 @@ const documentaryCardsContent = [
     {
       name: "Heck (CZ)",
       text: `For: Czech Radio, 2019<br><br>A personal odyssey into the heart of a Czech Christmas tradition, recorded at home with two frightened children and one equally frightened parent.<br><br>With Martin Ožvold and Viola Ježková`,
-      url: [null, "https://vltava.rozhlas.cz/peklicko-oceneny-dokument-brit-jensen-o-mikulasske-tradici-7697995", null, null],
+      url: [null, null, null, 'https://www.youtube.com/watch?v=lh0YauyPEDU'],
       img: "Pictures/čerti.jpg",
       big: 1.1
     },
@@ -98,7 +98,7 @@ const documentaryCardsContent = [
     {
       name: "Nothing To Brag About (CZ)",
       text: "For: Czech Radio and Iron Curtain Project, 2016<br><br>Before 1989, millions of Czechoslovaks were members of the Communist Party. Today, they seem to have vanished into thin air. Brit sets out to find a former party member willing to talk. How hard can it be? Quite hard, as it turns out.<br><br>With Román Špála and Eva Nachmilnerová",
-      url: [null, null, null, null],
+      url: [null, null, null, 'https://www.youtube.com/watch?v=jo6Tifr3koQ'],
       img: "Pictures/KSC knizka.jpeg",
       big: 1.3
     },
