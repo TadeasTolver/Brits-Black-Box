@@ -202,10 +202,10 @@ footer h3 {
 .more-link {
     font-size: 17px;
     color: rgb(232, 226, 226);
-    text-shadow: 0 0 10px rgba(15, 13, 13, 0.7);
+    text-shadow: 0 0 10px rgb white;
     font-weight: 700;
     margin-top: 0;
-    text-decoration: underline 2px black;
+    text-decoration: underline 2px white;
     padding: 5px;
     margin: 0 0 10px 0;
     width: 100%;
@@ -213,7 +213,7 @@ footer h3 {
 }
 
 .more-link:hover {
-    color: black;
+    text-decoration: underline 2px black;
 }
 
 
